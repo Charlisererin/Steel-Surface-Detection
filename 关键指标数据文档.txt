@@ -1,0 +1,27 @@
+results = { "UNet": {
+
+        "Class1_IoU": 0.67,
+
+        "Class2_IoU": 0.81,
+
+        "Class3_IoU": 0.77,
+
+        "mIoU": 0.75,
+
+        "FPS": 25,
+
+        "Parameters": 10    },
+
+      "OursModel": {
+
+        "Class1_IoU": 0.76,
+
+        "Class2_IoU": 0.89,
+
+        "Class3_IoU": 0.84,
+
+        "mIoU": 0.83,
+
+        "FPS": 30,
+
+        "Parameters": 15  }}
